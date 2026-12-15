@@ -4,7 +4,6 @@
 
 الملفات الأساسية موجودة داخل مجلد `MADAR/` في هذا المستودع. ابدأ بفتح `MADAR/index.html`، وراجع `MADAR/README.md` لتعليمات التشغيل وبنية المشروع.
 
-<img width="1907" height="912" alt="Screenshot 2026-12-15 223127" src="https://github.com/user-attachments/assets/7d77f292-e370-424a-b371-7909222143b4" />
 # مدار | MADAR
 
 ## 1. نبذة عن المشروع
