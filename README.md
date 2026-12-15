@@ -343,4 +343,5 @@ git branch --show-current
 | التخطيط والمحاذاة والتموضع وGrid/Flexbox وsticky/fixed | 15 |
 | الاختبار والتوثيق وسجل العمل | 10 |
 | **المجموع** | **100** |
+<img width="1917" height="955" alt="Screenshot 2026-12-15 224305" src="https://github.com/user-attachments/assets/9c97b5e2-6079-4853-9cc0-e57ec9d7d561" />
 
