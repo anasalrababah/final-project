@@ -1,0 +1,41 @@
+/* ==== Contact ==== */
+/* بطاقتا التواصل: شبكة عربتين */
+.contact-ways { display: grid; gap: 24px; grid-template-columns: 1fr; }
+@media (min-width: 640px) { .contact-ways { grid-template-columns: repeat(2, 1fr); } }
+.contact-card h3 { color: var(--color-dark); font-size: 20px; margin-bottom: 8px; }
+.contact-card p { color: var(--color-secondary-text); margin-bottom: 12px; }
+.contact-card .text-link { font-size: 17px; }
+.contact-icon {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px; border-radius: var(--radius-button);
+  background: var(--color-soft-green); color: var(--color-primary);
+  font-weight: bold; font-size: 20px; margin-bottom: 16px;
+}
+.contact-card .mail { direction: ltr; unicode-bidi: embed; }
+
+/* الأسئلة الشائعة: شبكة عربتين */
+.faq-grid { display: grid; gap: 24px; grid-template-columns: 1fr; }
+@media (min-width: 640px) { .faq-grid { grid-template-columns: repeat(2, 1fr); } }
+.faq-item h3 { color: var(--color-dark); font-size: 17px; margin-bottom: 6px; }
+.faq-item p { color: var(--color-secondary-text); font-size: 15px; margin: 0; }
+
+/* التنبيهات المتراكمة (Absolute stacking) */
+.notice-area { position: relative; height: 220px; margin-top: 8px; }
+.notice { position: absolute; width: min(440px, 92%); border-radius: var(--radius-card); padding: 24px; }
+.notice-back { background: var(--color-soft-green); inset-inline-end: 0; top: 24px; height: 190px; padding-top: 132px; font-size: 12px; color: var(--color-dark); }
+.notice-front { background: #fff; border: 1px solid var(--color-border); box-shadow: var(--shadow-card); inset-inline-end: 24px; top: 0; height: 150px; z-index: 2; }
+.notice .notice-title { font-weight: bold; color: var(--color-dark); margin-bottom: 4px; font-size: 14px; }
+.notice-front .notice-subtitle { color: var(--color-dark); font-weight: bold; font-size: 18px; margin: 10px 0 4px; }
+.notice-front p { color: var(--color-secondary-text); margin: 0; font-size: 14px; }
+@media (max-width: 639px) {
+  .notice-area { height: 250px; }
+  .notice { width: calc(100% - 24px); padding: 20px; }
+  .notice-back { height: 218px; padding-top: 150px; inset-inline-end: 0; }
+  .notice-front { height: 175px; inset-inline-end: 24px; }
+}
+
+/* CTA */
+.cta-card { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px 24px; background: var(--color-soft-green); border: 1px solid var(--color-border); border-radius: var(--radius-card); padding: 24px; }
+.cta-card h2 { color: var(--color-dark); font-size: 22px; margin-bottom: 4px; }
+.cta-card p { color: var(--color-secondary-text); margin: 0; }
+@media (max-width: 639px) { .cta-card { padding: 20px; } }

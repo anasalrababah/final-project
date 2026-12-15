@@ -1,0 +1,53 @@
+/* ==== Course detail ==== */
+.breadcrumb { margin-bottom: 8px; }
+.breadcrumb ol { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.breadcrumb a { color: var(--color-primary); text-decoration: none; font-weight: bold; }
+.breadcrumb a:hover { text-decoration: underline; }
+.breadcrumb .sep { color: var(--color-secondary-text); }
+.breadcrumb .current { color: var(--color-secondary-text); }
+.course-layout { display: grid; gap: 32px; align-items: start; grid-template-columns: 1fr; margin-top: 8px; }
+@media (min-width: 1024px) { .course-layout { grid-template-columns: 1fr 320px; gap: 32px; } }
+@media (max-width: 1023px) { .course-layout { gap: 24px; } }
+/* في RTL: العمود الأول يمينًا (المحتوى)، والثاني يسارًا (الملخص) — مطابق للمرجع */
+.course-main h1 { color: var(--color-dark); font-size: 32px; line-height: 1.35; margin: 12px 0 8px; }
+.course-main > p { color: var(--color-secondary-text); margin-bottom: 8px; }
+.panel { background: #fff; border: 1px solid var(--color-border); border-radius: var(--radius-card); padding: 24px; box-shadow: var(--shadow-card); margin-top: 24px; }
+.panel > h2 { color: var(--color-dark); font-size: 24px; margin-bottom: 8px; }
+.panel > p { color: var(--color-secondary-text); margin-bottom: 12px; }
+@media (max-width: 639px) { .panel { padding: 20px; } .course-main h1 { font-size: 26px; } }
+.build-list { list-style-position: inside; padding-inline-start: 4px; margin-top: 8px; color: var(--color-dark); }
+.build-list li { margin-bottom: 6px; }
+/* خطة التعلم: صفوف مرقمة */
+.syllabus { background: #fff; border: 1px solid var(--color-border); border-radius: var(--radius-card); overflow: hidden; box-shadow: var(--shadow-card); margin-top: 12px; }
+.syllabus-row { display: flex; align-items: flex-start; gap: 16px; padding: 16px 24px; border-bottom: 1px solid var(--color-border); }
+.syllabus-row:last-child { border-bottom: none; }
+.syllabus-row .num { color: var(--color-primary); font-weight: bold; font-size: 15px; min-width: 28px; text-align: center; padding-top: 2px; }
+.syllabus-row h3 { color: var(--color-dark); font-size: 18px; margin-bottom: 2px; }
+.syllabus-row p { color: var(--color-secondary-text); font-size: 14px; margin: 0; }
+@media (max-width: 639px) { .syllabus-row { padding: 14px 16px; } }
+/* المعاينة */
+.preview-box { background: var(--color-background); border: 1px solid var(--color-border); border-radius: var(--radius-card); padding: 16px; margin-top: 12px; }
+.preview-box iframe { width: 100%; height: 320px; border: 1px solid var(--color-border); border-radius: 12px; background: #fff; display: block; }
+@media (max-width: 639px) { .preview-box { padding: 12px; } .preview-box iframe { height: 390px; } }
+/* الملخص الجانبي */
+.summary-card { background: #fff; border: 1px solid var(--color-border); border-radius: var(--radius-card); padding: 24px; box-shadow: var(--shadow-card); }
+@media (min-width: 1024px) { .summary-card { position: sticky; top: 24px; } }
+@media (max-width: 639px) { .summary-card { padding: 20px; } }
+.price-label { color: var(--color-secondary-text); margin-bottom: 4px; }
+.price-value { color: var(--color-dark); font-size: 36px; font-weight: bold; line-height: 1.2; }
+.price-value .cur { font-size: 16px; font-weight: normal; color: var(--color-secondary-text); }
+.price-note { color: var(--color-secondary-text); font-size: 14px; margin-bottom: 16px; }
+.meta-list { border-top: 1px solid var(--color-border); padding-top: 16px; margin-bottom: 16px; display: flex; flex-direction: column; gap: 10px; }
+.meta-list .meta-row { display: flex; justify-content: space-between; gap: 16px; }
+.meta-list .meta-row span { color: var(--color-secondary-text); }
+.meta-list .meta-row strong { color: var(--color-dark); }
+.summary-actions { display: flex; flex-direction: column; gap: 12px; }
+.summary-actions .text-link { text-align: center; }
+/* المصادر */
+.source-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+.source-links a {
+  color: var(--color-primary); font-weight: bold; text-decoration: none;
+  background: #fff; border: 1px solid var(--color-border);
+  padding: 10px 18px; border-radius: var(--radius-button); font-size: 14px;
+}
+.source-links a:hover { background: var(--color-soft-green); }
