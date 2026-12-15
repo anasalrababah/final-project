@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مدار | بطاقة الجلسة الداخلية</title>
+  <link rel="stylesheet" href="../css/shared.css">
+  <style>
+    body { background: #F5F7FB; padding: 16px; font-size: 13px; }
+    @media (max-width: 639px) { body { padding: 12px; } }
+    .lesson-card { background: #fff; border: 1px solid #D7E0EA; border-radius: 12px; padding: 16px; box-shadow: 0 8px 24px rgba(23,43,68,.08); }
+    @media (max-width: 639px) { .lesson-card { padding: 12px; } }
+    .lesson-card h1 { color: #172B44; font-size: 17px; margin-bottom: 4px; }
+    .lesson-card p { color: #526477; margin-bottom: 14px; font-size: 13px; }
+    .lesson-links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .lesson-links a { color: #0F766E; font-weight: bold; text-decoration: none; border: 1px solid #D7E0EA; background: #fff; padding: 8px 16px; border-radius: 10px; font-size: 13px; }
+    .lesson-links a:hover { background: #E1F3EF; }
+  </style>
+</head>
+<body>
+  <article class="lesson-card">
+    <h1>جرّب وجهة الرابط</h1>
+    <p>نفس الموقع، ومستويات مختلفة للفتح.</p>
+    <div class="lesson-links">
+      <a href="../courses.html" target="_self">داخل الإطار</a>
+      <a href="../schedule.html" target="_parent">داخل المعاينة</a>
+      <a href="../contact.html" target="_top">في الصفحة كاملة</a>
+    </div>
+  </article>
+</body>
+</html>
